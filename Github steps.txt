@@ -1,0 +1,63 @@
+1)  first check git version to see if git is installed properly or not
+
+ git --version 
+ git version 2.51.2.windows.1
+
+2) one time only :-
+
+git config --global user.name "User Name"
+git config --global user.email "your-email@example.com"
+
+(to check username and email :- git config --global --list)
+
+3) Creating token 
+
+  - https://github.com/settings/tokens 
+  - Generate new token (classic)
+  - Note : give any name (ex: vs git token)
+  - expiry 90 days
+  - tick the repo checkbox
+  - (ghp_A1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r) copy this and keep it safe
+
+
+4) git init 
+  
+  - for git initialization
+
+5) git add .
+ 
+  - dot(.) means add everything in the current folder
+  - tells git what to track for the next commit
+
+6) git status (or) git status --short
+
+  - Which files are tracked or untracked
+  - Which files have changes staged (ready for commit)
+  - Which are modified but not yet added
+
+7) git branch -M main
+
+ - (-M) move/rename the current branch, even if a branch with that name already exists to (main) branch.
+
+8) git remote add origin https://github.com/Naveen00222/ML-Project.git
+
+  - remote : online copy of your repository
+  - add    : adding a new connection between your local project and that remote
+  - origin : nickname for that connection
+  - link   : link is in the github repository created.
+  - to sum it up you are telling "This local project on my computer belongs to that GitHub repository"
+
+9) git remote -v [OPTIONAL]
+
+  - to verify whether its connected 
+
+10) git push -u origin main
+
+  - to push your project to the github repository i.e all the files and stuff
+  - NB : refresh the git repo and see the files are there or not
+
+AFTER MAKING CHANGES (ex in app.py)
+
+11) git add app.py
+12) git commit -m "Updated app.py with latest changes"
+13) git push
